@@ -1,0 +1,25 @@
+.curr-stats { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin:48px 0; }
+.curr-stat  { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:20px; text-align:center; }
+.curr-stat-num   { font-family:var(--font-head); font-size:28px; font-weight:800; }
+.curr-stat-label { font-size:13px; color:var(--text3); margin-top:4px; }
+.accordion { display:flex; flex-direction:column; gap:10px; }
+.acc-item  { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; transition:border-color .25s; }
+.acc-open  { border-color:var(--border2); }
+.acc-header {
+  width:100%; display:flex; align-items:center; justify-content:space-between;
+  padding:18px 22px; background:none; border:none; color:var(--text);
+  cursor:pointer; text-align:left; gap:16px; transition:background .2s;
+}
+.acc-header:hover { background:var(--surface2); }
+.acc-left  { display:flex; align-items:center; gap:14px; }
+.acc-num   { width:36px; height:36px; border-radius:9px; background:var(--orange-subtle); color:var(--orange); display:flex; align-items:center; justify-content:center; font-family:var(--font-head); font-size:13px; font-weight:700; flex-shrink:0; }
+.acc-title { font-family:var(--font-head); font-size:15px; font-weight:700; margin-bottom:4px; }
+.acc-meta  { font-size:12px; color:var(--text3); display:flex; align-items:center; gap:6px; }
+.acc-dot   { color:var(--border2); }
+.acc-arrow { font-size:18px; color:var(--text3); flex-shrink:0; }
+.acc-open .acc-arrow { color:var(--orange); }
+.acc-body  { padding:4px 22px 20px 72px; }
+.acc-topics{ display:grid; grid-template-columns:1fr 1fr; gap:4px 24px; }
+.acc-topic { display:flex; align-items:center; gap:9px; font-size:13px; color:var(--text2); padding:6px 0; border-bottom:1px solid var(--border); }
+.topic-arrow { color:var(--orange); font-size:10px; flex-shrink:0; }
+@media (max-width:700px) { .curr-stats{grid-template-columns:1fr 1fr} .acc-topics{grid-template-columns:1fr} .acc-body{padding-left:22px} }

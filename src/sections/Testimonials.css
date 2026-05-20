@@ -1,0 +1,11 @@
+.testi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; margin-top:56px; }
+.testi-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:28px; position:relative; cursor:default; transition:border-color .3s; }
+.testi-card:hover { border-color:var(--border2); }
+.testi-badge  { position:absolute; top:20px; right:20px; background:rgba(80,200,100,.1); color:#50c864; border:1px solid rgba(80,200,100,.25); padding:3px 10px; border-radius:100px; font-size:11px; font-weight:600; }
+.testi-quote  { font-size:38px; color:var(--orange); line-height:1; margin-bottom:10px; font-family:Georgia,serif; }
+.testi-text   { font-size:14px; color:var(--text2); line-height:1.72; margin-bottom:22px; }
+.testi-author { display:flex; align-items:center; gap:13px; }
+.testi-avatar { width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:var(--font-head); font-size:15px; font-weight:700; color:#fff; flex-shrink:0; }
+.testi-name   { font-weight:600; font-size:14px; }
+.testi-role   { font-size:12px; color:var(--text3); margin-top:2px; }
+.testi-stars  { color:#ffaa00; font-size:13px; margin-top:5px; letter-spacing:1px; }
